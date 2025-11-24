@@ -8,7 +8,7 @@ const Order = db.model('Order', {
   buyerEmail: { type: String, required: true },
   products: [{
     type: String,
-    ref: 'Product', // ref will automatically fetch associated products for us
+    ref: 'Product',
     index: true,
     required: true
   }],
